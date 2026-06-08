@@ -2,7 +2,7 @@
 
 Installation:
 ```
-> git clone gh repo clone fnstart/Sortsy && cd Sortsy
+> git clone https://github.com/fnstart/Sortsy.git && cd Sortsy
 ```
 
 Install packages & Run:
