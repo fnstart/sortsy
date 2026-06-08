@@ -5,7 +5,8 @@ Installation:
 > git clone https://github.com/fnstart/Sortsy.git && cd Sortsy
 ```
 
-Install packages & Run:
+Install packages & Run (bun fails to install vue-demi use npm):
 ```
-> bun i && bun run dev
+> npm i && npm run dev
 ```
+
